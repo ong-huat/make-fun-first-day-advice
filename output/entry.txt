@@ -1,0 +1,1 @@
+Your first job isn't to be clever — it's to be checkable: small steps, visible output, and a test for everything you claim works.
